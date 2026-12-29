@@ -76,3 +76,4 @@ dialog.big{border:0;padding:0;background:none;max-width:96vw;max-height:96vh;col
 .data .chips{margin:0}
 .nums tbody th{width:58%;background:var(--paper);font-weight:500}.nums .sub th{background:var(--soft);font-weight:700}
 .reach{margin:0 0 1.4em}.reach .maps{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:flex-end}.reach h4{margin:0 0 6px;font-size:.95rem}.reach svg{display:block;max-width:100%;height:auto}.reach text{font:600 12px Overpass,sans-serif;fill:var(--dim)}.reach .hot{fill:var(--hot)}.reach .ok{fill:var(--soft);stroke:var(--line)}.reach .fl{fill:#fff}.reach image{image-rendering:pixelated}.reach figcaption{margin-top:8px;color:var(--dim);font-size:.92rem;max-width:74ch}
+.turn{display:inline-flex;width:24px;height:24px;flex:none}.turn [hidden]{display:none}.chip.fam:hover span{text-decoration:none}.fam small{color:var(--dim)}
